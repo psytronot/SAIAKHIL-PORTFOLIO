@@ -20,8 +20,8 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
+            sans: ['Manrope', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['Space Mono', 'monospace'],
           },
           colors: {
             graphite: {
@@ -360,14 +360,20 @@
           View Selected Work
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
         </a>
+        <a href="https://orbital-lab-lq22ug.v2.appdeploy.ai/" target="_self" class="btn-magnetic px-5 py-3 rounded-lg border border-accent-cyan/40 bg-accent-cyan/10 hover:bg-accent-cyan/15 text-accent-cyan text-xs sm:text-sm font-mono transition-all flex items-center gap-2" aria-label="Launch Aryaksha Space Exploration Lab">
+          Launch Aryaksha Lab <span aria-hidden="true">↗</span>
+        </a>
         <a href="#workbench" class="btn-magnetic px-5 py-3 rounded-lg border border-white/[0.1] bg-graphite-900/60 hover:bg-graphite-800 text-slate-300 text-xs sm:text-sm font-mono transition-all flex items-center gap-2">
-          Open Aerodynamic Workbench
+          Open Engineering Workbench
+        </a>
+        <a href="https://www.linkedin.com/in/saiakhilmalladi/" target="_blank" rel="noopener noreferrer" class="btn-magnetic px-4 py-3 rounded-lg border border-white/[0.08] hover:border-slate-600 text-slate-300 hover:text-white text-xs font-mono transition-all">
+          LinkedIn Profile &nearr;
         </a>
         <a href="https://github.com/psytronot" target="_blank" rel="noopener noreferrer" class="btn-magnetic px-4 py-3 rounded-lg border border-white/[0.08] hover:border-slate-600 text-slate-400 hover:text-white text-xs font-mono transition-all">
-          github.com/psytronot &nearr;
+          GitHub Profile &nearr;
         </a>
-        <a href="https://github.com/psytronot" target="_blank" rel="noopener noreferrer" class="btn-magnetic px-4 py-3 rounded-lg border border-accent-cyan/30 bg-accent-cyan/5 hover:border-accent-cyan/60 text-accent-cyan text-xs font-mono transition-all">
-          View Project Source &nearr;
+        <a href="https://github.com/psytronot/SAIAKHIL-PORTFOLIO" target="_blank" rel="noopener noreferrer" class="btn-magnetic px-4 py-3 rounded-lg border border-white/[0.08] hover:border-slate-600 text-slate-400 hover:text-white text-xs font-mono transition-all">
+          Portfolio Source &nearr;
         </a>
       </div>
 
@@ -474,27 +480,27 @@
                 Aryaksha Space Exploration Lab
               </h3>
               <p class="text-slate-300 text-sm leading-relaxed mb-6 font-normal">
-                An interactive computational orbital mechanics toolkit. Implements Keplerian orbit propagation, state-vector coordinate transformations (ECI / ECEF), ground-track trajectory projection, and satellite data handling and trajectory visualization.
+                A live space-software environment for Earth-orbit satellite tracking and preliminary mission analysis, combining an Earth–Moon 3D scene, SGP4 satellite tracking, and Orekit numerical propagation.
               </p>
               
               <!-- Roadmap / Grounded Status Note -->
               <div class="mb-6 p-3 rounded-lg bg-graphite-950/80 border border-white/[0.06] text-xs font-mono flex items-start gap-2.5 text-slate-400">
                 <span class="text-accent-amber mt-0.5">&bull;</span>
-                <span><strong class="text-slate-300">Development Scope:</strong> Two-body Keplerian mechanics & coordinate conversions functional; higher-order gravitational perturbation dynamics are in development.</span>
+                <span><strong class="text-slate-300">Live deployment:</strong> Earth–Moon 3D visualization, SGP4 satellite tracking, and Orekit numerical propagation. Outputs are for exploratory mission analysis, not operational flight use.</span>
               </div>
 
               <div class="flex flex-wrap gap-2 mb-6">
                 <span class="btn-magnetic px-2.5 py-1 rounded bg-graphite-800/80 border border-white/[0.06] text-xs font-mono text-slate-300">Orbital Mechanics</span>
-                <span class="btn-magnetic px-2.5 py-1 rounded bg-graphite-800/80 border border-white/[0.06] text-xs font-mono text-slate-300">Python</span>
-                <span class="btn-magnetic px-2.5 py-1 rounded bg-graphite-800/80 border border-white/[0.06] text-xs font-mono text-slate-300">ECI/ECEF Transforms</span>
+                <span class="btn-magnetic px-2.5 py-1 rounded bg-graphite-800/80 border border-white/[0.06] text-xs font-mono text-slate-300">SGP4 Tracking</span>
+                <span class="btn-magnetic px-2.5 py-1 rounded bg-graphite-800/80 border border-white/[0.06] text-xs font-mono text-slate-300">Orekit Propagation</span>
                 <span class="btn-magnetic px-2.5 py-1 rounded bg-graphite-800/80 border border-white/[0.06] text-xs font-mono text-slate-300">Ground-Track</span>
               </div>
             </div>
 
             <div class="card-content pt-4 border-t border-white/[0.06] flex items-center justify-between">
               <span class="text-xs font-mono text-slate-400">Propagation & Coordinates</span>
-              <a href="https://orbital-lab-lq22ug.v2.appdeploy.ai/" target="_blank" rel="noopener noreferrer" class="btn-magnetic text-accent-cyan hover:text-white text-xs font-mono flex items-center gap-1">
-                Open Live Application &rarr;
+              <a href="https://orbital-lab-lq22ug.v2.appdeploy.ai/" target="_self" aria-label="Open Aryaksha Space Exploration Lab in this tab" class="btn-magnetic text-accent-cyan hover:text-white text-xs font-mono flex items-center gap-1">
+                Launch Aryaksha &rarr;
               </a>
             </div>
           </div>
@@ -614,7 +620,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div class="grid gap-4">
           <article class="tilt-wrapper"><div class="tilt-card bg-graphite-900/60 backdrop-blur-xl border border-white/[0.08] rounded-2xl p-6 h-full"><div class="card-glare"></div><div class="card-content"><div class="text-[10px] font-mono text-accent-cyan uppercase tracking-wider">2017–2024 · Education</div><h3 class="text-xl font-semibold text-white mt-2">B.Tech in Aerospace Engineering</h3><p class="text-sm text-slate-400 mt-2 leading-relaxed">Hindustan Institute of Technology and Science (HITS), Chennai.</p></div></div></article>
-          <article class="tilt-wrapper"><div class="tilt-card bg-graphite-900/60 backdrop-blur-xl border border-white/[0.08] rounded-2xl p-6 h-full"><div class="card-glare"></div><div class="card-content"><div class="text-[10px] font-mono text-accent-indigo uppercase tracking-wider">2024–2025 · Space</div><h3 class="text-xl font-semibold text-white mt-2">Advanced Certification Programme in Space Technologies</h3><p class="text-sm text-slate-400 mt-2 leading-relaxed">Indian Institute of Science (IISc), Bengaluru.</p></div></div></article>
+          <article class="tilt-wrapper"><div class="tilt-card bg-graphite-900/60 backdrop-blur-xl border border-white/[0.08] rounded-2xl p-6 h-full"><div class="card-glare"></div><div class="card-content"><div class="text-[10px] font-mono text-accent-indigo uppercase tracking-wider">NOV 2024–APR 2025 · SPACE</div><h3 class="text-xl font-semibold text-white mt-2">Advanced Certification Programme in Space Technologies</h3><p class="text-sm text-slate-400 mt-2 leading-relaxed">Indian Institute of Science (IISc), Bengaluru.</p></div></div></article>
           <article class="tilt-wrapper"><div class="tilt-card bg-graphite-900/60 backdrop-blur-xl border border-white/[0.08] rounded-2xl p-6 h-full"><div class="card-glare"></div><div class="card-content"><div class="text-[10px] font-mono text-accent-amber uppercase tracking-wider">DEC 2025–MAR 2027 · AI / ML · IN PROGRESS</div><h3 class="text-xl font-semibold text-white mt-2">Professional Certificate Programme in Generative AI, Machine Learning & Intelligent Automation</h3><p class="text-sm text-slate-400 mt-2 leading-relaxed">IHFC, Technology Innovation Hub of IIT Delhi.</p></div></div></article>
         </div>
         <div class="grid gap-4">
@@ -850,7 +856,7 @@
 
             <div>
               <label for="contact-message" class="block text-xs font-mono text-slate-400 mb-1.5">Message / Inquiry</label>
-              <textarea id="contact-message" rows="4" required placeholder="Regarding Arakshya calculations, composite testing documentation, or engineering opportunities..." class="w-full bg-graphite-950 border border-white/[0.08] focus:border-accent-cyan rounded-lg px-3.5 py-2.5 text-xs text-white placeholder-slate-600 focus:outline-none transition-colors"></textarea>
+              <textarea id="contact-message" rows="4" required placeholder="Regarding Aryaksha mission analysis, composite materials research, or aerospace engineering opportunities..." class="w-full bg-graphite-950 border border-white/[0.08] focus:border-accent-cyan rounded-lg px-3.5 py-2.5 text-xs text-white placeholder-slate-600 focus:outline-none transition-colors"></textarea>
             </div>
 
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
